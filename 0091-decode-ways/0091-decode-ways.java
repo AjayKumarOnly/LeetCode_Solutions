@@ -2,7 +2,7 @@ class Solution {
     public int numDecodings(String s) {
         //int[] dp = new int[s.length()+1];
         int past = 1, prev = (s.charAt(0) == '0') ? 0 : 1;
-        if(s.length() == 0 || s.charAt(0) == '0' ) return 0;
+        //if(s.length() == 0 || s.charAt(0) == '0' ) return 0;
         for (int i = 1; i < s.length(); i++) {
             int curr = 0;
             if (s.charAt(i) != '0') {
