@@ -1,19 +1,21 @@
 class Solution {
     public int numDecodings(String s) {
-        int[] dp = new int[s.length()+1];
-        dp[0] = 1;
-        for(int i = 1; i <= s.length() ; i++){
-            if(s.charAt(i-1) != '0') {
-                dp[i] = dp[i-1];
+        //int[] dp = new int[s.length()+1];
+        int past = 1, prev = (s.charAt(0) == '0') ? 0 : 1;
+        if(s.length() == 0 || s.charAt(0) == '0' ) return 0;
+        for (int i = 1; i < s.length(); i++) {
+            int curr = 0;
+            if (s.charAt(i) != '0') {
+                curr += prev;
             }
-            if(i > 1 && s.charAt(i-2) != '0'){
-                int twoDigit = Integer.parseInt(s.substring(i-2,i));
-                if(twoDigit <= 26){
-                    dp[i] += dp[i-2];
-                }
+            int twoDigit = Integer.parseInt(s.substring(i - 1, i + 1));
+            if (s.charAt(i-1)!= '0' && twoDigit <= 26) {
+                curr += past;
             }
+            past = prev;
+            prev = curr;
         }
-        return dp[s.length()];
+        return prev;
     }
 }
 
