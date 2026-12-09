@@ -14,6 +14,9 @@ class Solution {
         for(int i = pos; i < candidates .length; i++){
             if (i > pos && candidates[i] == candidates[i - 1])
                 continue;
+            if (candidates[i] > target) {
+                break;
+            }
             temp.add(candidates[i]);
             backTrack(i+1,res,temp,candidates,target-candidates[i]);
             temp.remove(temp.size()-1);
