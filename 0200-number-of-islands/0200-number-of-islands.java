@@ -20,7 +20,7 @@ class Solution {
         int n = grid.length;
         int m = grid[0].length;
 
-        //  this is for the direction
+        //  this is for 4 the direction
         int[] dx = { -1, 0, 1, 0 };
         int[] dy = { 0, 1, 0, -1 };
 
