@@ -1,14 +1,9 @@
 class Solution {
     public boolean isPrefixString(String s, String[] words) {
-        String prefix[] = new String[words.length];
-        int idx = 0;
-        StringBuilder temp = new StringBuilder();
+        StringBuilder res = new StringBuilder();
         for(String str : words){
-            temp.append(str);
-            prefix[idx++] = temp.toString();
-        } 
-        for(String str : prefix){
-            if(str.equals(s)) return true;
+            res.append(str);
+            if(res.toString().equals(s)) return true;
         }
         return false;
     }
