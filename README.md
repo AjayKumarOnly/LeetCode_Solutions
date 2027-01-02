@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -626,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2278-percentage-of-letter-in-string](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2278-percentage-of-letter-in-string) |
 | [2301-match-substring-after-replacement](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -1011,6 +1013,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1291-sequential-digits](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/1291-sequential-digits) |
 | [1952-three-divisors](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/1952-three-divisors) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2765-longest-alternating-subarray](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/2765-longest-alternating-subarray) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AjayKumarOnly/LeetCode_Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
