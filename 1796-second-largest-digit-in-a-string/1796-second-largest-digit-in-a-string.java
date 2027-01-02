@@ -1,17 +1,17 @@
 class Solution {
     public int secondHighest(String s) {
-        int large = -1;
-        int second = -1;
+        int first = -1 , second = -1;
         for(char c : s.toCharArray()){
             if(Character.isDigit(c)){
-                int i = c -'0';
-                if(large < i){
-                second =  large;
-                large = i;
-            }else if(second < i && large > i) second = i;
+                if(first < Character.getNumericValue(c)){
+                    second = first;
+                    first = Character.getNumericValue(c);
+                }
+                else if (Character.getNumericValue(c) < first && Character.getNumericValue(c) > second){
+                    second = Character.getNumericValue(c);
+                }
             }
         }
-   
         return second;
     }
 }
